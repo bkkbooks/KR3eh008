@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3eh008_000-jc.yaml, hash: 'sha256:8bac252506e6531bf68468b33189bbaee257156a6957d06db0d5a47ed1ff6a8d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eh008_000-jc.markers.yaml, hash: 'sha256:0fda2258592464a7e0069aeb5a1c38fb8371f4d0c048ef4fd4ccac1152ea2844'}
+  - {seq: 0, role: markers, filename: assets/KR3eh008_000-jc.markers.yaml, hash: 'sha256:7cf08d0862171249e5a35de5906385eba3dd4be4e5d542247cdd3ed185f7ae61'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1061,4 +1061,4 @@ table_of_contents:
   label: 癘
   type: section
   level: 2
-hash: sha256:cc31b9cb37a6a5be1a6c7bb4475628a9e947c95629a719d5cb7254adce9556e2
+hash: sha256:78fa1436ba1a1f4aeb3abb6f3b03131f8afceef5960b248455eecb890c14227b
